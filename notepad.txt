@@ -1,0 +1,41 @@
+# 🔥 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔥 Virtual Environment
+venv/
+.env/
+.env.local
+
+# 🔥 Flask
+instance/
+.webassets-cache
+
+# 🔥 Logs
+*.log
+
+# 🔥 OS files
+.DS_Store
+Thumbs.db
+
+# 🔥 IDE
+.vscode/
+.idea/
+
+# 🔥 Database files (IMPORTANT)
+*.db
+*.sqlite3
+*.sql
+
+# 🔥 MySQL dumps / backups
+*.dump
+*.bak
+
+# 🔥 Secrets (VERY IMPORTANT)
+.env
+config.py
+
+# 🔥 Node (if you ever use frontend tools)
+node_modules/
